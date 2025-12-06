@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-rush-black text-rush-text font-sans;
+  }
+}
+
+/* Hide scrollbar for cleaner UI */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Subtle gradient background for the whole app */
+.app-bg {
+  background: radial-gradient(circle at top right, rgba(220, 38, 38, 0.08), transparent 40%),
+              radial-gradient(circle at bottom left, rgba(220, 38, 38, 0.05), transparent 40%),
+              #050505;
+  min-height: 100vh;
+}
+
+.glass-panel {
+  background: rgba(17, 17, 17, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
